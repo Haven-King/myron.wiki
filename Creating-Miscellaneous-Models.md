@@ -1,0 +1,3 @@
+Sometimes, you might want to create a model that is going to be used in a context other than blocks and items. Myron will load models in your `models/misc` directory even if they're not associated with any blocks/items.
+
+You can get a `BakedModel` instance for these models with `Myron#getModel`. For a complete example, see the [test repository](https://github.com/Hephaestus-Dev/myron/blob/1.5.0-test/src/main/java/dev/monarkhes/myrontest/TorusBlockEntityRenderer.java).
