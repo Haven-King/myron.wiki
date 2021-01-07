@@ -1,5 +1,5 @@
 ## The Model
-Models should be centered on the origin, `[0, 0, 0]`. Standard Minecraft blocks are of the unit size (1x1x1). Once you have your block model, put the exported `.obj` file in your `models/block` folder.
+Models should be centered on the origin, `[0, 0, 0]`. Standard Minecraft blocks are of the unit size (1x1x1).
 
 ## The Material
 Despite using obj's `.mtl` ending, Myron materials are very different to accommodate the options and restrictions of Minecraft and Fabric's rendering API. The only things you need from the exported .mtl file are the names of each material. A basic example of the format is as follows:
