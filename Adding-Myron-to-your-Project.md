@@ -12,3 +12,5 @@ dependencies {
 ```
 
 The latest version can be found on [this repository's releases page](https://github.com/Hephaestus-Dev/myron/releases).
+
+Myron requires Fabric API version 0.29.0 or above!
