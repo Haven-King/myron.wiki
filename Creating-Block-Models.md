@@ -1,4 +1,3 @@
-## The BlockState
 Once you've created your model, all that's left is for it to be added to your BlockState file:
 ```
 {
