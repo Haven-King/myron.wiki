@@ -6,7 +6,7 @@ To make your model use an `.obj` file, add it to the `model` parameter:
   "gui_light": "side"
 }
 ```
-Item models support parents, making the transformation for block models very easy. If you do need to specify your own transformations, you can do that too:
+You can include or omit the `.obj` extension here, either will work. Item models support parents, making the transformation for block models very easy. If you do need to specify your own transformations, you can do that too:
 ```json
 {
   "model": "myron:misc/torus",
