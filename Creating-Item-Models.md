@@ -1,4 +1,4 @@
-To make your model use an `.obj` file, add it to the `model` parameter:
+Item models should be placed in your `models/item` directory. To make your model use an `.obj` file, add it to the `model` parameter:
 ```json
 {
   "parent": "minecraft:block/block",
