@@ -1,4 +1,4 @@
-Once you've created your model, all that's left is for it to be added to your BlockState file:
+Once you have your block model, put the exported `.obj` and material files in your `models/block` folder. Now all that's left is for it to be added to your BlockState file:
 ```json
 {
   "multipart": [
